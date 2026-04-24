@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Testimonials</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-50 font-sans">
+    <section class="max-w-6xl mx-auto py-16 px-6 text-center">
+      <!-- Heading -->
+      <h1 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">
+        10,000+ of our users love our products.
+      </h1>
+
+      <p class="text-gray-600 mb-10 max-w-2xl mx-auto">
+        We only provide great products combined with excellent customer service.
+        See what our satisfied customers are saying about our services.
+      </p>
+
+      <!-- Ratings -->
+      <style>
+        .star-rating::before {
+          content: "★★★★★";
+          color: #facc15; /* yellow */
+          margin-right: 6px;
+        }
+      </style>
+
+      <div class="flex items-center gap-2">
+        <span class="star-rating"></span>
+        <span>Rated 5 Stars in Reviews</span>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <span class="star-rating"></span>
+        <span>Rated 5 Stars in Report Guru</span>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <span class="star-rating"></span>
+        <span>Rated 5 Stars in BestTech</span>
+      </div>
+
+      <!-- Testimonials -->
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Card 1 -->
+        <div
+          class="bg-purple-700 text-white p-6 rounded-xl shadow-lg text-left"
+        >
+          <div class="flex items-center gap-4 mb-4">
+            <img src="https://i.pravatar.cc/40?img=1" class="rounded-full" />
+            <div>
+              <h4 class="font-semibold">Colton Smith</h4>
+              <p class="text-sm text-purple-200">Verified Buyer</p>
+            </div>
+          </div>
+          <p class="text-sm">
+            "We needed the same printed design as the one we had ordered a week
+            prior. Not only did they find the original order, but we also
+            received it in time. Excellent!"
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div
+          class="bg-purple-700 text-white p-6 rounded-xl shadow-lg text-left md:mt-6"
+        >
+          <div class="flex items-center gap-4 mb-4">
+            <img src="https://i.pravatar.cc/40?img=2" class="rounded-full" />
+            <div>
+              <h4 class="font-semibold">Irene Roberts</h4>
+              <p class="text-sm text-purple-200">Verified Buyer</p>
+            </div>
+          </div>
+          <p class="text-sm">
+            "Customer service is always excellent and very quick turnaround.
+            Completely delighted with the simplicity of the purchase and the
+            speed of delivery."
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div
+          class="bg-purple-700 text-white p-6 rounded-xl shadow-lg text-left md:mt-12"
+        >
+          <div class="flex items-center gap-4 mb-4">
+            <img src="https://i.pravatar.cc/40?img=3" class="rounded-full" />
+            <div>
+              <h4 class="font-semibold">Anne Wallace</h4>
+              <p class="text-sm text-purple-200">Verified Buyer</p>
+            </div>
+          </div>
+          <p class="text-sm">
+            "Put an order in with this company and can only praise them for the
+            very high standard. Will definitely use them again and recommend
+            them to everyone."
+          </p>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
